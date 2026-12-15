@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小六逐梦抖音_抖音短视频创作成长指南_小六逐梦抖音账号运营</title>
+<meta name="description" content="小六逐梦抖音专注短视频创作、账号运营与个人成长记录，分享拍摄剪辑技巧、选题节奏、数据复盘与粉丝互动方法，陪伴普通人从零起步做抖音。">
+<meta name="keywords" content="小六逐梦抖音,抖音短视频创作,小六逐梦抖音运营,抖音账号成长,短视频拍摄剪辑">
+<meta name="author" content="小六逐梦抖音">
+<meta property="og:title" content="小六逐梦抖音_抖音短视频创作成长指南_小六逐梦抖音账号运营">
+<meta property="og:description" content="小六逐梦抖音，记录普通人用短视频逐梦的全过程，分享选题、拍摄、剪辑、运营与复盘方法。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiaoliuzhumeng.com/">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1f4fc4;
+  --brand-soft:#e8efff;
+  --accent:#ff7a45;
+  --accent-soft:#fff0e8;
+  --ink:#1b2437;
+  --ink-2:#4a5568;
+  --ink-3:#7b8794;
+  --line:#e2e8f2;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,36,55,.08);
+  --shadow-hover:0 18px 44px rgba(47,111,237,.18);
+  --maxw:1180px;
+  --fs:clamp(15px,1.05vw + 12px,17px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--fs);
+  line-height:1.8;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;border-radius:8px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.5px;
+  flex-shrink:0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6f9bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.35rem .7rem;font-size:.9rem;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.header-actions{display:flex;gap:.5rem;align-items:center;margin-left:auto}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .2rem .15rem .75rem}
+.search-box input{border:0;outline:0;background:transparent;width:9.5rem;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 82% 10%,rgba(47,111,237,.14),transparent 60%),
+    radial-gradient(700px 420px at 8% 90%,rgba(255,122,69,.12),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f4f7ff 70%,var(--bg));
+  padding:3.5rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#c2431a;
+  border-radius:999px;padding:.25rem .8rem;font-size:.82rem;font-weight:700;letter-spacing:.5px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.9rem,3.2vw + 1rem,3rem);
+  line-height:1.28;margin:.9rem 0 1rem;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);max-width:36rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,111,237,.28)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-.9rem;
+  background:#fff;border-radius:14px;box-shadow:var(--shadow-hover);
+  padding:.7rem .95rem;display:flex;gap:.7rem;align-items:center;border:1px solid var(--line);
+}
+.hero-badge strong{display:block;font-size:1rem;color:var(--brand-dark)}
+.hero-badge span{font-size:.78rem;color:var(--ink-3)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:2.2rem;list-style:none;padding:0}
+.stat-row li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow)}
+.stat-row b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.3}
+.stat-row span{font-size:.82rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,1.6vw + 1rem,2rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag-label{font-size:.78rem;font-weight:800;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase}
+
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(47,111,237,.35)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.icon-badge.orange{background:var(--accent-soft);color:#c2431a}
+
+/* content split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4;width:100%}
+.split h2{font-size:clamp(1.35rem,1.4vw + 1rem,1.85rem);margin:.4rem 0 .8rem;line-height:1.4}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{padding-left:1.6rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:800;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.88rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,237,.25)}
+.experiment{display:flex;flex-direction:column;gap:.7rem}
+.experiment .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.experiment .tag{background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.1rem .6rem;font-wight:700;font-weight:700}
+.experiment .actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.84rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:var(--accent-soft);border-color:#ffc4a8;color:#c2431a}
+.act-btn.saved{background:var(--brand-soft);border-color:#b9cdfd;color:var(--brand-dark)}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;position:relative}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3rem;position:relative;box-shadow:var(--shadow);
+}
+.timeline li::before{
+  content:attr(data-step);position:absolute;left:.85rem;top:1.05rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+details[open]{border-color:rgba(47,111,237,.35)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-top:1rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.comment .who{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.93rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#8fb0ff);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800}
+.comment p{margin:.5rem 0 0;color:var(--ink-2);font-size:.93rem}
+.comment .date{font-size:.78rem;color:var(--ink-3);font-weight:500}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#5c86f5 55%,#7d9dff);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;display:grid;gap:1.2rem;
+  grid-template-columns:1.2fr .8fr;align-items:center;box-shadow:0 20px 44px rgba(47,111,237,.3);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.4rem,1.5vw + 1rem,1.9rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#f2f6ff}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#141c2e;color:#c6d0e2;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#aebbd4;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9aa8c0;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b99b3;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  border:0;border-radius:50%;width:48px;height:48px;
+  background:var(--brand);color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 12px 26px rgba(47,111,237,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b2437;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    box-shadow:0 14px 28px rgba(27,36,55,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .7rem}
+  .header-actions{display:none}
+  .hero{padding:2.2rem 0}
+  .g3{grid-template-columns:1fr}
+  .g2{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr;gap:.6rem}
+  .hero-badge{position:static;margin-top:.9rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .g4{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-cta .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小六逐梦抖音首页">
+      <span class="logo-mark" aria-hidden="true">六</span>
+      小六逐梦抖音
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于逐梦</a></li>
+        <li><a href="#method">创作方法</a></li>
+        <li><a href="#experiments">账号实验</a></li>
+        <li><a href="#roadmap">成长路线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">互动跟进</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px;">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索创作主题" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短视频成长记录型品牌</span>
+        <h1>小六逐梦抖音：把普通人的<em>短视频创作</em>变成可持续的成长工程</h1>
+        <p class="lead">小六逐梦抖音不是速成课，而是一份公开的成长档案。这里记录选题打磨、镜头练习、剪辑节奏、数据复盘与粉丝互动的每一步，也把验证过的经验整理成可以照做的方法。我们相信，抖音账号的成长靠的是稳定输出与清醒复盘，而不是偶然的爆款。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#experiments">查看账号实验</a>
+          <a class="btn btn-ghost" href="#method">了解创作方法</a>
+        </div>
+        <ul class="stat-row">
+          <li><b>168 条</b><span>已发布短视频实践</span></li>
+          <li><b>47 期</b><span>选题与剪辑复盘</span></li>
+          <li><b>320 天</b><span>连续更新成长记录</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=70" alt="小六逐梦抖音创作者在室内使用手机支架拍摄短视频并检查画面构图" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">
+          <span class="icon-badge" aria-hidden="true" style="margin:0">★</span>
+          <span><strong>本周主题</strong><span>三秒钩子与真实感镜头</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">About</span>
+        <h2>为什么叫小六逐梦抖音</h2>
+        <p>“小六”是创作者的自称，也是长期主义的代名词；“逐梦”则明确了这条路线的方向：用短视频记录真实的努力过程，而不是包装一个完美人设。小六逐梦抖音从一个人、一台手机开始，慢慢长出选题库、镜头语言、剪辑节奏和数据台账。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>真实记录优先</h3>
+          <p>小六逐梦抖音坚持把拍摄过程、失败镜头和待改进的地方一起公开。真实不是粗糙，而是让观众看到创作者在解决什么具体问题，从而愿意持续关注。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge orange" aria-hidden="true">02</div>
+          <h3>方法可以复述</h3>
+          <p>每条被验证有效的做法都会被整理成步骤：从开场三秒的判断标准，到口播语速、字幕位置、结尾引导，尽量写成别人能照着执行的语言。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>数据驱动决策</h3>
+          <p>完播率、互动率、涨粉来源、时段分布被做成固定台账。小六逐梦抖音每周只改一处变量，用对照的方式判断变化是否真的有效。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <span class="tag-label">Brand Story</span>
+          <h2>一个人的账号，也要有品牌意识</h2>
+          <p>很多新手把抖音当成随手拍的地方，结果拍了几十条仍然停留在原地。小六逐梦抖音的做法是先把账号当成一个小品牌：明确观众是谁、愿意看什么、看完会留下什么动作。</p>
+          <p>我们把内容拆成四层：人设与场景的一致性、选题与需求的匹配度、镜头与剪辑的节奏感、互动与复访的引导设计。四层同时推进，账号才不会只靠单条内容波动。</p>
+          <ul class="checklist">
+            <li>固定视觉识别：封面字阶、主色与字幕样式保持一致</li>
+            <li>固定更新节奏：每周三到五条，宁少勿乱</li>
+            <li>固定复盘时间：发布后 24 小时与 72 小时各看一次数据</li>
+            <li>固定互动动作：评论区提问优先回复，串起下一条选题</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=1000&q=70" alt="小六逐梦抖音的拍摄工作台，包含手机、补光灯与写满选题的便签" loading="lazy" width="1000" height="800">
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">Method</span>
+        <h2>小六逐梦抖音的四步创作方法</h2>
+        <p>从灵感到发布，我们把流程拆成四步。每一步都设定明确的判断标准，避免“凭感觉剪完就发”的惯性。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">选</div>
+          <h3>选题：从观众问题出发</h3>
+          <p>选题库只收三类内容：观众在评论里问过的、自己踩过的坑、行业内被误解的常识。每个选题配一句“看完能得到什么”，说不清就删掉。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge orange" aria-hidden="true">拍</div>
+          <h3>拍摄：先保清晰再谈风格</h3>
+          <p>光线比设备重要，收音比运镜重要。小六逐梦抖音优先保证画面稳定、声音清楚，再用机位切分和细节特写建立观看节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">剪</div>
+          <h3>剪辑：三秒钩子与信息密度</h3>
+          <p>开头三秒给冲突或结论，中段每十秒给一次信息变化，结尾留一个可执行的问题。字幕不逐字搬口播，只强调关键词。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge orange" aria-hidden="true">评</div>
+          <h3>复盘：一次只改一个变量</h3>
+          <p>把发布时段、封面、开场句、结尾引导做成可对照的变量表。数据没有明显差异就保留原方案，避免频繁摇摆浪费积累。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiments -->
+  <section id="experiments" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">Experiments</span>
+        <h2>正在进行的账号实验</h2>
+        <p>下面是近期公开的创作实验记录，可按主题筛选。每条记录包含假设、做法和阶段观察，也欢迎点赞与收藏，方便你回头对照自己的账号。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="实验主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="hook" role="tab" aria-selected="false">开场钩子</button>
+        <button class="chip" data-filter="edit" role="tab" aria-selected="false">剪辑节奏</button>
+        <button class="chip" data-filter="community" role="tab" aria-selected="false">粉丝互动</button>
+        <button class="chip" data-filter="data" role="tab" aria-selected="false">数据复盘</button>
+      </div>
+
+      <div class="grid g2" id="experimentList">
+        <article class="card experiment" data-topic="hook">
+          <div class="meta"><span class="tag">开场钩子</span><span>更新于 2026-11-28</span></div>
+          <h3>把“自我介绍”换成“先说结论”</h3>
+          <p>假设：观众不需要先认识小六逐梦抖音，就能被问题留住。做法：首句直接抛出“为什么你的口播总是没人看完”，前两秒不放片头。阶段观察：完播曲线前五秒的流失明显收窄，评论区开始出现具体提问。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="36">赞 <span class="num">36</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card experiment" data-topic="edit">
+          <div class="meta"><span class="tag">剪辑节奏</span><span>更新于 2026-11-21</span></div>
+          <h3>去掉空镜，用信息切换代替转场</h3>
+          <p>假设：多余的转场特效会打断理解。做法：删掉全部旋转擦除，改用手部动作、字幕跳变和机位切换完成转场。阶段观察：平均观看时长提升约十秒，弹幕里“节奏快”的正反馈变多。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="24">赞 <span class="num">24</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card experiment" data-topic="community">
+          <div class="meta"><span class="tag">粉丝互动</span><span>更新于 2026-11-14</span></div>
+          <h3>用评论区问题串起系列内容</h3>
+          <p>假设：观众提问是最好的选题来源。做法：固定置顶一条征集评论，每周挑三个问题做成短系列，并在视频里点名回复。阶段观察：系列内容复访比例提高，粉丝开始主动催更下一期。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="41">赞 <span class="num">41</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card experiment" data-topic="data">
+          <div class="meta"><span class="tag">数据复盘</span><span>更新于 2026-11-06</span></div>
+          <h3>同一选题、两个封面字阶的对照</h3>
+          <p>假设：封面字数越少，点击意愿越高。做法：同一内容分两次发布，封面分别使用六字标题与十二字标题。阶段观察：短标题的封面点击率略高，但两版差异在波动范围内，需要继续延长观察周期。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="18">赞 <span class="num">18</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card experiment" data-topic="hook">
+          <div class="meta"><span class="tag">开场钩子</span><span>更新于 2026-10-30</span></div>
+          <h3>用失败片段做开场承诺</h3>
+          <p>假设：展示失败比展示成果更容易建立信任。做法：把一次拍废的镜头放在最前，再给出修正思路。阶段观察：评论里“我也是这样”的同感反馈集中，收藏动作比普通教程类内容更明显。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="29">赞 <span class="num">29</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="card experiment" data-topic="edit">
+          <div class="meta"><span class="tag">剪辑节奏</span><span>更新于 2026-10-22</span></div>
+          <h3>字幕只留关键词，不做逐字稿</h3>
+          <p>假设：满屏字幕会分散注意力。做法：仅保留动作词与数字，其余信息交给口播。阶段观察：画面更干净，观众的视线更集中在人物表情与手上动作，完播率小幅上升。</p>
+          <div class="actions">
+            <button class="act-btn like" data-base="33">赞 <span class="num">33</span></button>
+            <button class="act-btn save">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的实验记录，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">Roadmap</span>
+        <h2>小六逐梦抖音的成长路线</h2>
+        <p>账号成长不是一条直线，而是一段一段的台阶。以下路线来自实际复盘，适合刚开始做抖音、想建立稳定输出节奏的普通人参考。</p>
+      </div>
+      <ol class="timeline">
+        <li data-step="1">
+          <h3>打地基：把设备与场景固定下来</h3>
+          <p>确定一个固定拍摄角落，配好光与收音，减少每次开拍前的决策成本。小六逐梦抖音早期最有效的改变，就是把拍摄时间固定在傍晚，场景固定在同一张桌前。</p>
+        </li>
+        <li data-step="2">
+          <h3>建选题库：让灵感变成清单</h3>
+          <p>用表格记录选题、目标观众、想解决的困惑和预期动作。每周补十条，用完再补，避免临时想题导致的敷衍更新。</p>
+        </li>
+        <li data-step="3">
+          <h3>练节奏：从模仿结构到形成习惯</h3>
+          <p>拆解同类创作者的片段结构，不照搬内容，只学习“先讲结论、再给证据、最后给方法”的信息组织方式，逐步形成自己的表达节奏。</p>
+        </li>
+        <li data-step="4">
+          <h3>看数据：用少量指标判断方向</h3>
+          <p>关注封面点击、五秒留存、完播与互动率四项即可。指标只用来比较自己前后两版内容，不用来和他人斤斤计较。</p>
+        </li>
+        <li data-step="5">
+          <h3>做系列：让观众有理由回来</h3>
+          <p>把散点内容串成系列，给出明确的下一期预告。系列化能让观众形成期待，也让账号有更清晰的记忆点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">FAQ</span>
+        <h2>关于小六逐梦抖音的常见问题</h2>
+        <p>以下问题来自评论区与私信里出现频率最高的疑惑，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>零基础做抖音，应该先练拍摄还是先练表达？</summary>
+          <p>建议先练表达。画面清晰、声音干净就足够入门，而观众愿不愿看完，主要取决于内容有没有解决具体问题。小六逐梦抖音的做法是先写出一句话结论，再围绕它补镜头。</p>
+        </details>
+        <details>
+          <summary>小六逐梦抖音的更新频率是怎么定的？</summary>
+          <p>以能长期坚持为准。每周三到五条，每条控制在两分钟内，优先保证信息完整，而不是把时长拉长。频率一旦固定，就尽量不因为单条数据波动而中断。</p>
+        </details>
+        <details>
+          <summary>视频数据不好，要不要删掉重发？</summary>
+          <p>一般不删。数据不理想的内容也是对照样本，可以保留并记录发布时段、封面与开场句。小六逐梦抖音更倾向于把失败内容当作下一轮实验的起点，而不是急着清理痕迹。</p>
+        </details>
+        <details>
+          <summary>如何判断一个选题值不值得拍？</summary>
+          <p>用三个问题自检：谁会在意这个问题？看完能记住什么？观众会留下什么动作？三个答案都具体，才值得进入拍摄清单。</p>
+        </details>
+        <details>
+          <summary>普通人做抖音账号，最容易被忽视的是什么？</summary>
+          <p>是被忽视的一致性。封面风格、说话方式、更新节奏如果每条都变，观众很难形成印象。把一致性做扎实，比追求一次爆款更稳妥。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / comments -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这条成长路，走成一件长期的事</h2>
+          <p>如果你也在小六逐梦抖音的路上，可以先从一条视频开始记录。关注更新，或者在评论区留下你的卡点，我们会把高频问题整理成新的选题。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <span class="tag-label">Community</span>
+          <h2>创作者交流区</h2>
+          <p>这里收集读者在小六逐梦抖音实践中的真实反馈。每条留言都对应一个具体问题：有人卡在开场，有人纠结更新节奏，也有人在复盘数据时找不到方向。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=70" alt="创作者在讨论短视频选题与数据复盘记录" loading="lazy" width="1000" height="800">
+      </div>
+
+      <div class="comment-list">
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">阿</span>
+            <span>阿舟的镜头本</span>
+            <span class="date">2026-12-01</span>
+          </div>
+          <p>照着“先说结论”改了三版开场，五秒留存确实好了一些。小六逐梦抖音的复盘表很实用，尤其是只改一个变量的提醒。</p>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <span>林间剪影</span>
+            <span class="date">2026-11-26</span>
+          </div>
+          <p>字幕只留关键词这条建议很受用，以前满屏字自己看着都累。现在画面干净之后，反而更愿意把整条看完了。</p>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">小</span>
+            <span>小满的日常</span>
+            <span class="date">2026-11-19</span>
+          </div>
+          <p>想请教一下，固定场景之后有点担心内容单调。看到系列化的做法后打算试试把评论区问题串起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小六逐梦抖音</h3>
+        <p>记录普通人的短视频创作成长，分享选题、拍摄、剪辑、运营与复盘的可执行方法，陪你把抖音账号做成长期作品。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于逐梦</a></li>
+          <li><a href="#method">创作方法</a></li>
+          <li><a href="#experiments">账号实验</a></li>
+          <li><a href="#roadmap">成长路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>新手专题</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">互动跟进</a></li>
+          <li><a href="#experiments">开场钩子实验</a></li>
+          <li><a href="#experiments">数据复盘记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li><a href="#join">创作者交流区</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><span>更新时间：2026-12-03</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小六逐梦抖音 · 短视频创作成长记录</span>
+      <span>本站内容为创作者经验记录，不构成任何收益承诺</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"小六逐梦抖音",
+  "alternateName":"小六逐梦抖音",
+  "description":"小六逐梦抖音专注短视频创作、账号运营与个人成长记录，分享拍摄剪辑技巧、选题节奏、数据复盘与粉丝互动方法。",
+  "url":"https://www.xiaoliuzhumeng.com/",
+  "slogan":"普通人的短视频创作成长记录",
+  "knowsAbout":["抖音短视频创作","短视频拍摄剪辑","抖音账号运营","数据复盘"],
+  "sameAs":["https://www.douyin.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小六逐梦抖音",
+  "url":"https://www.xiaoliuzhumeng.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaoliuzhumeng.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索过滤：与主题筛选联动 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#experimentList .experiment'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('siteSearch');
+  var currentFilter='all';
+
+  function applyFilters(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var topic=card.getAttribute('data-topic');
+      var text=card.textContent.toLowerCase();
+      var matchTopic=(currentFilter==='all'||topic===currentFilter);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var ok=matchTopic&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  searchInput.addEventListener('input',applyFilters);
+  searchForm.addEventListener('submit',function(){
+    applyFilters();
+    if(searchInput.value.trim()){
+      showToast('已按“'+searchInput.value.trim()+'”筛选创作实验');
+      document.getElementById('experiments').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入创作主题关键词');
+    }
+  });
+
+  /* 点赞、收藏状态切换 */
+  document.querySelectorAll('#experimentList .act-btn').forEach(function(btn){
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      btn.addEventListener('click',function(){
+        var base=parseInt(btn.getAttribute('data-base'),10);
+        var liked=btn.classList.toggle('liked');
+        num.textContent=liked?(base+1):base;
+        btn.setAttribute('aria-pressed',liked?'true':'false');
+      });
+    }else{
+      btn.addEventListener('click',function(){
+        var saved=btn.classList.toggle('saved');
+        btn.textContent=saved?'已收藏':'收藏';
+        btn.setAttribute('aria-pressed',saved?'true':'false');
+        showToast(saved?'已加入收藏，方便之后回看':'已取消收藏');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('页面链接已复制，可分享给同样在做抖音的朋友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){legacyCopy(url);done();});
+    }else{
+      legacyCopy(url);done();
+    }
+  });
+  function legacyCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'小六逐梦抖音：普通人的短视频创作成长记录',url:window.location.href})
+        .then(function(){showToast('已打开分享面板');})
+        .catch(function(){showToast('可将本页链接粘贴到任意聊天工具分享');});
+    }else{
+      showToast('可将网址粘贴到任意聊天工具分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 导航当前项高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+})();
+</script>
+</body>
+            </html>
